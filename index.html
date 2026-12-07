@@ -272,5 +272,12 @@
   </section>
 
   <footer>© 2026 Sumit Chhabra.</footer>
+  <script>
+    document.querySelectorAll('a').forEach(function (link) {
+      if (link.textContent.toUpperCase().includes('RESUME')) {
+        link.href = 'resume.pdf';
+      }
+    });
+  </script>
 </body>
 </html>
